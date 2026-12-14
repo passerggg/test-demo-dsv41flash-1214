@@ -1,2 +1,13 @@
-# test-demo-dsv41flash-1214
-a test demo (The pelican rides a bicycle/鹈鹕骑自行车) by ds-v41-flash-1214 on dsh
+使用DeepSeek-V4.1-Flash-1214 on dsh 0.3.0-rc.2 完成。
+
+提示词
+使用 Three.js 创建一个精致、可交互的 3D 网页场景：一只鹈鹕正在骑自行车。
+
+鹈鹕、自行车、环境、动画、灯光、摄像机和交互均通过程序实现。鹈鹕需要真实地骑自行车，并具有协调的腿部、脚踏、车轮和身体运动。
+
+不要使用 SVG、2D Canvas、外部 3D 模型或预渲染动画。
+
+最终输出一个可以直接在现代浏览器中运行的完整 HTML 文件。
+
+成本
+...统计中
